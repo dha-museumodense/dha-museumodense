@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Hej, jeg er Dan Henrik Andreasen  
 
-<!--
-**dha-museumodense/dha-museumodense** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital udvikler ved [Museum Odense](https://museumodense.dk)**  
+Jeg arbejder med digitale løsninger, datavisualisering og kulturarvsteknologi.  
 
-Here are some ideas to get you started:
+🔍 **Fokusområder:**  
+- Webudvikling og API-design  
+- Digital formidling af kulturarv  
+- Open source og samarbejde  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 **Kontakt:** [dha@museumodense.dk](mailto:dha@museumodense.dk)  
+
+---
+💡 Her deler jeg projekter og kode, som understøtter arbejdet med vores samlinger, kulturarvsdata og digitale oplevelser hos Museum Odense.
